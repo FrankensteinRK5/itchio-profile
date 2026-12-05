@@ -27,14 +27,14 @@
 
 @font-face {
   font-family: "Hi Melody";
-  src: url("https://cdn.jsdelivr.net/gh/nndda/itchio-profile@main/assets/fonts/hi-melody.400.woff2") format("woff2");
+  src: url("https://cdn.jsdelivr.net/gh/FrankensteinRK5//itchio-profile@main/assets/fonts/hi-melody.400.woff2") format("woff2");
 }
 
 @font-face {
   font-family: FA;
 
   /* src: url("https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/webfonts/fa-solid-900.woff2") format("woff2"); */
-  src: url("https://cdn.jsdelivr.net/gh/nndda/itchio-profile@main/dist/i.woff2") format("woff2");
+  src: url("https://cdn.jsdelivr.net/gh/FrankensteinRK5//itchio-profile@main/dist/i.woff2") format("woff2");
 }
 
 /* BUG: multiple @font-face causes the -52em inset and background-size properties to be merged on build... for some reason... :/ */
@@ -252,7 +252,7 @@ a {
 /* Scrolling background. */
 .custom-scrolling-bg {
   inset: -52em;
-  background: url("https://cdn.jsdelivr.net/gh/nndda/itchio-profile@main/assets/hero/hideout.svg");
+  background: url("https://cdn.jsdelivr.net/gh/FrankensteinRK5//itchio-profile@main/assets/hero/hideout.svg");
   background-size: 52em auto;
   animation: 9s linear infinite bg-scroll;
 }
@@ -303,7 +303,7 @@ a {
 
     display: inline-flex;
     contain: paint;
-    content: url("https://cdn.jsdelivr.net/gh/nndda/itchio-profile@main/assets/profile.webp");
+    content: url("https://cdn.jsdelivr.net/gh/FrankensteinRK5//itchio-profile@main/assets/profile.webp");
     border-radius: 9px;
     box-shadow: 0 0 8px var(--shadow);
   }
@@ -473,7 +473,7 @@ a {
 
 /* Corner border background */
 .custom-window-supportme > div {
-  border-image: url("https://cdn.jsdelivr.net/gh/nndda/itchio-profile@main/assets/b.3ae5f9.png") 30;
+  border-image: url("https://cdn.jsdelivr.net/gh/FrankensteinRK5//itchio-profile@main/assets/b.3ae5f9.png") 30;
 }
 
 a.custom-source-code-ribbon {
@@ -648,7 +648,7 @@ a.custom-source-code-ribbon {
   */
 
   border: 1.5em solid #0000;
-  border-image: url("https://cdn.jsdelivr.net/gh/nndda/itchio-profile@main/assets/b2.png") 30 !important;
+  border-image: url("https://cdn.jsdelivr.net/gh/FrankensteinRK5//itchio-profile@main/assets/b2.png") 30 !important;
 }
 
 .custom-supportme-frame > * {
@@ -795,7 +795,7 @@ a.custom-cb {
 
     /* Corner border background */
     border: 1.3em solid;
-    border-image: url("https://cdn.jsdelivr.net/gh/nndda/itchio-profile@main/assets/b.fc3a78.png") 30;
+    border-image: url("https://cdn.jsdelivr.net/gh/FrankensteinRK5//itchio-profile@main/assets/b.fc3a78.png") 30;
   }
 }
 
@@ -1018,7 +1018,7 @@ s {
 
     /* Border corner background */
     border: 1.6em solid;
-    border-image: url("https://cdn.jsdelivr.net/gh/nndda/itchio-profile@main/assets/b3.fc3a78.png") 30;
+    border-image: url("https://cdn.jsdelivr.net/gh/FrankensteinRK5//itchio-profile@main/assets/b3.fc3a78.png") 30;
   }
 
   /*
