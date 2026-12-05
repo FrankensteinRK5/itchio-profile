@@ -8,15 +8,15 @@
     "email": "talk@nnda.dev",
     "url": "https://nnda.dev"
   },
-  "homepage": "https://github.com/nndda/itchio-profile#readme",
+  "homepage": "https://github.com/FrankensteinRK5/itchio-profile#readme",
   "license": "MIT",
   "private": true,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nndda/itchio-profile.git"
+    "url": "git+https://github.com/FrankensteinRK5/itchio-profile.git"
   },
   "bugs": {
-    "url": "https://github.com/nndda/itchio-profile/issues"
+    "url": "https://github.com/FrankensteinRK5/itchio-profile/issues"
   },
   "scripts": {
     "build": "bun src/scripts/build.ts",
